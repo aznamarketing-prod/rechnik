@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 1,
+  "release": "v3.3.0",
+  "generatedAt": "2026-11-23T05:06:20.142Z",
+  "application": {
+    "commit": "c983adf2a80eded6365a00f60f7107ef20d700a6",
+    "sourcePathsClean": true,
+    "sourceFingerprint": {
+      "sha256": "f83aaa853e6e7728bdd80dd8fbaffdd09832a83645a6604a0b94c0461f95781f",
+      "fileCount": 197
+    },
+    "runtime": {
+      "bun": "1.4.4",
+      "node": "v26.3.0",
+      "platform": "linux"
+    },
+    "compiler": "SchXslt 1.10.1 + SaxonJS xslt3 2.7",
+    "execution": "SaxonJS + xmllint-wasm in browser workers"
+  },
+  "artefacts": [
+    {
+      "path": "public/kosit/v2026-08-31",
+      "version": "v2026-08-31",
+      "specification": "XRechnung 3.0.2 / EN 16931 validation 1.3.16 / XRechnung Schematron 2.6.0",
+      "manifestSha256": "77a6b965a4c9d071a5e09fff3193731457f4c1f34604579ef64849570769b638",
+      "fileCount": 25,
+      "sourceUrl": "https://github.com/itplr-kosit/validator-configuration-xrechnung/releases/download/v2026-08-31/xrechnung-3.0.2-validator-configuration-2026-08-31.zip",
+      "publisherCommit": null,
+      "mirrorCommit": null
+    },
+    {
+      "path": "public/zugferd/2026-11-pinned",
+      "version": "2026-11-pinned",
+      "specification": "ZUGFeRD 2.5.x / Factur-X 1.09.x (FeRD / FNFE-MPE profile rules)",
+      "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+      "fileCount": 25,
+      "sourceUrl": null,
+      "publisherCommit": "97ba0f3d4ef2abed5780e9490d5c3a2be832ab1d",
+      "mirrorCommit": "d0c39409ec2d058ef461d1107791c5dce0f2e513"
+    },
+    {
+      "path": "public/peppol/3.0.22",
+      "version": "3.0.22",
+      "specification": "Peppol BIS Billing 3.0 (3.0.22): UBL 2.1 XSD, CEN EN 16931 rules, Peppol rules incl. country-qualified rules",
+      "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2",
+      "fileCount": 18,
+      "sourceUrl": "https://github.com/OpenPEPPOL/peppol-bis-invoice-3/tree/3.0.22/rules/sch",
+      "publisherCommit": null,
+      "mirrorCommit": null
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "kosit-ubl-invoice",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "kosit"
+      },
+      "passed": true,
+      "result": {
+        "validator": "kosit",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "EN16931 XRechnung (UBL Invoice)",
+        "specification": "XRechnung 3.0.2 / EN 16931 validation 1.3.16 / XRechnung Schematron 2.6.0",
+        "configurationVersion": "v2026-08-31",
+        "manifestSha256": "77a6b965a4c9d071a5e09fff3193731457f4c1f34604579ef64849570769b638",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "xrechnung"
+        ],
+        "durationMs": 1020,
+        "findings": [
+          {
+            "stage": "xrechnung",
+            "ruleId": "BR-DE-TMP-32",
+            "severity": "info"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/EN16931-UBL-validation.sef.json": "124ad5f4e61f7f34a8c5e193175ac1f8649d4eeab7b2c21b42097a4d04f1db3e",
+          "rules/XRechnung-UBL-validation.sef.json": "696ea2eb585acb03fc82076049e91ee28173dac8793b3c62d0c6707d94b0a95b"
+        }
+      }
+    },
+    {
+      "id": "kosit-ubl-credit-note",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "kosit"
+      },
+      "passed": true,
+      "result": {
+        "validator": "kosit",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "EN16931 XRechnung (UBL CreditNote)",
+        "specification": "XRechnung 3.0.2 / EN 16931 validation 1.3.16 / XRechnung Schematron 2.6.0",
+        "configurationVersion": "v2026-08-31",
+        "manifestSha256": "77a6b965a4c9d071a5e09fff3193731457f4c1f34604579ef64849570769b638",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "xrechnung"
+        ],
+        "durationMs": 667,
+        "findings": [
+          {
+            "stage": "xrechnung",
+            "ruleId": "BR-DE-TMP-32",
+            "severity": "info"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/EN16931-UBL-validation.sef.json": "124ad5f4e61f7f34a8c5e193175ac1f8649d4eeab7b2c21b42097a4d04f1db3e",
+          "rules/XRechnung-UBL-validation.sef.json": "696ea2eb585acb03fc82076049e91ee28173dac8793b3c62d0c6707d94b0a95b"
+        }
+      }
+    },
+    {
+      "id": "kosit-cii-invoice",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "kosit"
+      },
+      "passed": true,
+      "result": {
+        "validator": "kosit",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "EN16931 XRechnung (CII)",
+        "specification": "XRechnung 3.0.2 / EN 16931 validation 1.3.16 / XRechnung Schematron 2.6.0",
+        "configurationVersion": "v2026-08-31",
+        "manifestSha256": "77a6b965a4c9d071a5e09fff3193731457f4c1f34604579ef64849570769b638",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "xrechnung"
+        ],
+        "durationMs": 467,
+        "findings": [
+          {
+            "stage": "xrechnung",
+            "ruleId": "PEPPOL-EN16931-R120",
+            "severity": "warning"
+          },
+          {
+            "stage": "xrechnung",
+            "ruleId": "BR-DE-17",
+            "severity": "warning"
+          },
+          {
+            "stage": "xrechnung",
+            "ruleId": "BR-DE-TMP-32",
+            "severity": "info"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/cii/16b/xsd/CrossIndustryInvoice_100pD16B.xsd": "3baf143b90f289d62c5dfb086aa51fa183490a2d0b38a40c6b31dcae0760f2ba",
+          "resources/cii/16b/xsd/CrossIndustryInvoice_QualifiedDataType_100pD16B.xsd": "6649215914728652e883662bec1d3eab008c215e86a59f3bb417db9723ee8c5c",
+          "resources/cii/16b/xsd/CrossIndustryInvoice_ReusableAggregateBusinessInformationEntity_100pD16B.xsd": "1c42244298a863bcc0b5196983ff0a5d084fcabe58aea77ef82b242e7cd0ddfd",
+          "resources/cii/16b/xsd/CrossIndustryInvoice_UnqualifiedDataType_100pD16B.xsd": "04fce6f6f28521886731294be18a4e6bb5cb3003456457d99ad5c4d3e652f497",
+          "rules/EN16931-CII-validation.sef.json": "67c3b653fd2c92b8cc0d42f26c97fbe0d515eadd319b9405a7b6f64223dbd956",
+          "rules/XRechnung-CII-validation.sef.json": "9483749b0aa3e550c8ab3bd061d77dde12de42eb4b9083e41c19a67a0deca2f6"
+        }
+      }
+    },
+    {
+      "id": "kosit-br-co-16",
+      "expected": {
+        "status": "completed",
+        "accepted": false,
+        "validator": "kosit",
+        "requiredRules": [
+          "BR-CO-16"
+        ]
+      },
+      "passed": true,
+      "result": {
+        "validator": "kosit",
+        "status": "completed",
+        "accepted": false,
+        "scenarioName": "EN16931 XRechnung (UBL Invoice)",
+        "specification": "XRechnung 3.0.2 / EN 16931 validation 1.3.16 / XRechnung Schematron 2.6.0",
+        "configurationVersion": "v2026-08-31",
+        "manifestSha256": "77a6b965a4c9d071a5e09fff3193731457f4c1f34604579ef64849570769b638",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "xrechnung"
+        ],
+        "durationMs": 565,
+        "findings": [
+          {
+            "stage": "en16931",
+            "ruleId": "BR-CO-16",
+            "severity": "error"
+          },
+          {
+            "stage": "xrechnung",
+            "ruleId": "BR-DE-TMP-32",
+            "severity": "info"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/EN16931-UBL-validation.sef.json": "124ad5f4e61f7f34a8c5e193175ac1f8649d4eeab7b2c21b42097a4d04f1db3e",
+          "rules/XRechnung-UBL-validation.sef.json": "696ea2eb585acb03fc82076049e91ee28173dac8793b3c62d0c6707d94b0a95b"
+        }
+      }
+    },
+    {
+      "id": "kosit-xsd-missing-number",
+      "expected": {
+        "status": "completed",
+        "accepted": false,
+        "validator": "kosit",
+        "requiredRules": [
+          "XSD"
+        ]
+      },
+      "passed": true,
+      "result": {
+        "validator": "kosit",
+        "status": "completed",
+        "accepted": false,
+        "scenarioName": "EN16931 XRechnung (UBL Invoice)",
+        "specification": "XRechnung 3.0.2 / EN 16931 validation 1.3.16 / XRechnung Schematron 2.6.0",
+        "configurationVersion": "v2026-08-31",
+        "manifestSha256": "77a6b965a4c9d071a5e09fff3193731457f4c1f34604579ef64849570769b638",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "xrechnung"
+        ],
+        "durationMs": 647,
+        "findings": [
+          {
+            "stage": "schema",
+            "ruleId": "XSD",
+            "severity": "error"
+          },
+          {
+            "stage": "en16931",
+            "ruleId": "BR-02",
+            "severity": "error"
+          },
+          {
+            "stage": "xrechnung",
+            "ruleId": "BR-DE-TMP-32",
+            "severity": "info"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/EN16931-UBL-validation.sef.json": "124ad5f4e61f7f34a8c5e193175ac1f8649d4eeab7b2c21b42097a4d04f1db3e",
+          "rules/XRechnung-UBL-validation.sef.json": "696ea2eb585acb03fc82076049e91ee28173dac8793b3c62d0c6707d94b0a95b"
+        }
+      }
+    },
+    {
+      "id": "zugferd-minimum",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "zugferd"
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "ZUGFeRD / Factur-X MINIMUM",
+        "specification": "ZUGFeRD 2.5 / Factur-X 1.09 / MINIMUM",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 178,
+        "findings": [],
+        "fileFingerprints": {
+          "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "7830de0041e47dd035fb482d369414422768ff215a3cf668f9fa83f720cec2cc",
+          "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "f669cd8fc2adb1ebbc983bbfe0beed56d0bdf40e5792eb2d79f7256bcc65ab3a",
+          "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "06d4245cc75927b3cf016fae8162249c95167158ed2e512dc63d6e7e5c89fed3",
+          "minimum/Factur-X_MINIMUM.xsd": "dbd1e4cafb4e8c5a3e58c05649ab7009b0c8fcbc5c41b652f3b3fc96207e87f3",
+          "minimum/rules.sef.json": "5b6683d7532d44bae9e9b6074cd13878363aab99a2f525dec1cb39392667bfc9"
+        }
+      }
+    },
+    {
+      "id": "zugferd-basicwl",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "zugferd"
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "ZUGFeRD / Factur-X BASIC WL",
+        "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / BASIC WL",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 410,
+        "findings": [],
+        "fileFingerprints": {
+          "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "5d72dd3f0df511b2994ea41b199685f9cc538e9ce57d50c84d21988fe1455c6e",
+          "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "17d5300dcb6d7c1d7ac70c4d28c89fd3b778abb820129ac320b9010d4dc6bed3",
+          "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "2f4686c41172611f7fc2347a7103a12c01746da17a5f7eded53254ceeff2469f",
+          "basicwl/Factur-X_BASICWL.xsd": "6cd8f22081b659ebeb0a86a741ed454d1771460b822579a55b43f5f0cdd81356",
+          "basicwl/rules.sef.json": "5f48b2b98f1f5dfd449e4008c20659b37963f472a48f6664f88f613d75a54e04"
+        }
+      }
+    },
+    {
+      "id": "zugferd-basic",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "zugferd"
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "ZUGFeRD / Factur-X BASIC",
+        "specification": "ZUGFeRD 2.5 / Factur-X 1.09 / BASIC",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 746,
+        "findings": [],
+        "fileFingerprints": {
+          "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "fd6958ad55567fbffb127b62b80d9cc76039a6f90315b81cba890646b824743f",
+          "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "69304e326166e4daf02b0f3822d302327dfeff07f0ef16df5b100aa4bdfc5da7",
+          "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "0386218417686704266ee06991ab0312d46317757a87378246593c328bc64fd6",
+          "basic/Factur-X_BASIC.xsd": "5323ab1d1bb8f42ee8180cc153b29246b6fe1cec6446d048fd34d6f33a8f7512",
+          "basic/rules.sef.json": "1e4b432e344808ea64aa485d8d8867d372cb426e4de179e3b136104fa18c069d"
+        }
+      }
+    },
+    {
+      "id": "zugferd-en16931",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "zugferd"
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "ZUGFeRD / Factur-X EN 16931",
+        "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EN 16931",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 751,
+        "findings": [],
+        "fileFingerprints": {
+          "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "4bd1753b1f078ecc50468ec90e505a63a72c6c1f2449a893f37c72a2e933fe04",
+          "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "d6bf8e38c3d5595c670655ccb7ee89655ae244943aaf09a31758160caabc7894",
+          "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "60ee4d11da40c7ec42a4da1fb77b5d7bbffcdce42afd863fcd9da9334765315c",
+          "en16931/Factur-X_EN16931.xsd": "cb98b34e59398fcd8d48f29963a3fd6f4c49af9a8307569f4a1ced634f1aa885",
+          "en16931/rules.sef.json": "bf583b7bb315c3ec7c590e8c6a346cfff1b44923f6c4bc1e87979727d5e243da"
+        }
+      }
+    },
+    {
+      "id": "zugferd-extended",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "zugferd"
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "ZUGFeRD / Factur-X EXTENDED",
+        "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EXTENDED",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 1270,
+        "findings": [],
+        "fileFingerprints": {
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "ece13000d4f99c97ef09b909e9f8646d45415c46fd24d19d3c9b771c72ae2b34",
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "83cef3c48a6c83149733ffdced362e230e9ae482f62acdfb8c0fb3a919452fdb",
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "c6c9f7b3f36c821999f20d7b7fff30db64112bc7b2a8f132e3d048d859855d00",
+          "extended/Factur-X_EXTENDED.xsd": "2accff44dbdc405f38fd35d789ff5e6262396940356ed362009509cd024556c6",
+          "extended/rules.sef.json": "a5bd8b09035bfbf2683451b8b3b9469b3b6b439679ea85679670a802ba19e98f"
+        }
+      }
+    },
+    {
+      "id": "zugferd-2.5.2-tax-cardinality",
+      "expected": {
+        "status": "completed",
+        "accepted": false,
+        "validator": "zugferd",
+        "requiredRules": [
+          "BR-FXEXT-CO-04"
+        ],
+        "noSchemaErrors": true
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": false,
+        "scenarioName": "ZUGFeRD / Factur-X EXTENDED",
+        "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EXTENDED",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 1144,
+        "findings": [
+          {
+            "stage": "zugferd",
+            "ruleId": "BR-FXEXT-S08b",
+            "severity": "error"
+          },
+          {
+            "stage": "zugferd",
+            "ruleId": "BR-FXEXT-S-08ini",
+            "severity": "warning"
+          },
+          {
+            "stage": "zugferd",
+            "ruleId": "BR-FXEXT-S-08rev",
+            "severity": "warning"
+          },
+          {
+            "stage": "zugferd",
+            "ruleId": "BR-FXEXT-CO-04",
+            "severity": "error"
+          }
+        ],
+        "fileFingerprints": {
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "ece13000d4f99c97ef09b909e9f8646d45415c46fd24d19d3c9b771c72ae2b34",
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "83cef3c48a6c83149733ffdced362e230e9ae482f62acdfb8c0fb3a919452fdb",
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "c6c9f7b3f36c821999f20d7b7fff30db64112bc7b2a8f132e3d048d859855d00",
+          "extended/Factur-X_EXTENDED.xsd": "2accff44dbdc405f38fd35d789ff5e6262396940356ed362009509cd024556c6",
+          "extended/rules.sef.json": "a5bd8b09035bfbf2683451b8b3b9469b3b6b439679ea85679670a802ba19e98f"
+        }
+      }
+    },
+    {
+      "id": "zugferd-2.5.2-item-attribute-rule",
+      "expected": {
+        "status": "completed",
+        "accepted": false,
+        "validator": "zugferd",
+        "requiredRules": [
+          "BR-FXEXT-BR-54-1"
+        ]
+      },
+      "passed": true,
+      "result": {
+        "validator": "zugferd",
+        "status": "completed",
+        "accepted": false,
+        "scenarioName": "ZUGFeRD / Factur-X EXTENDED",
+        "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EXTENDED",
+        "configurationVersion": "2026-11-pinned",
+        "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa",
+        "performedStages": [
+          "schema",
+          "zugferd"
+        ],
+        "durationMs": 973,
+        "findings": [
+          {
+            "stage": "zugferd",
+            "ruleId": "BR-FXEXT-BR-54-1",
+            "severity": "error"
+          }
+        ],
+        "fileFingerprints": {
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "ece13000d4f99c97ef09b909e9f8646d45415c46fd24d19d3c9b771c72ae2b34",
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "83cef3c48a6c83149733ffdced362e230e9ae482f62acdfb8c0fb3a919452fdb",
+          "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "c6c9f7b3f36c821999f20d7b7fff30db64112bc7b2a8f132e3d048d859855d00",
+          "extended/Factur-X_EXTENDED.xsd": "2accff44dbdc405f38fd35d789ff5e6262396940356ed362009509cd024556c6",
+          "extended/rules.sef.json": "a5bd8b09035bfbf2683451b8b3b9469b3b6b439679ea85679670a802ba19e98f"
+        }
+      }
+    },
+    {
+      "id": "peppol-invoice",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "peppol"
+      },
+      "passed": true,
+      "result": {
+        "validator": "peppol",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "Peppol BIS Billing 3.0 (UBL Invoice)",
+        "specification": "Peppol BIS Billing 3.0 (3.0.22)",
+        "configurationVersion": "3.0.22",
+        "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "peppol"
+        ],
+        "durationMs": 427,
+        "findings": [],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/CEN-EN16931-UBL.sef.json": "4badbbef06ef588b3b377d64ccca9f6d67c85e057bbf5823c39365be74300bcb",
+          "rules/PEPPOL-EN16931-UBL.sef.json": "037c71f98c5ddeb30ebb76a8badf55a112de8d1b840794c34b9e05a10e6cc176"
+        }
+      }
+    },
+    {
+      "id": "peppol-credit-note",
+      "expected": {
+        "status": "completed",
+        "accepted": true,
+        "validator": "peppol"
+      },
+      "passed": true,
+      "result": {
+        "validator": "peppol",
+        "status": "completed",
+        "accepted": true,
+        "scenarioName": "Peppol BIS Billing 3.0 (UBL CreditNote)",
+        "specification": "Peppol BIS Billing 3.0 (3.0.22)",
+        "configurationVersion": "3.0.22",
+        "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "peppol"
+        ],
+        "durationMs": 417,
+        "findings": [],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/CEN-EN16931-UBL.sef.json": "4badbbef06ef588b3b377d64ccca9f6d67c85e057bbf5823c39365be74300bcb",
+          "rules/PEPPOL-EN16931-UBL.sef.json": "037c71f98c5ddeb30ebb76a8badf55a112de8d1b840794c34b9e05a10e6cc176"
+        }
+      }
+    },
+    {
+      "id": "peppol-r003",
+      "expected": {
+        "status": "completed",
+        "accepted": false,
+        "validator": "peppol",
+        "requiredRules": [
+          "PEPPOL-EN16931-R003"
+        ]
+      },
+      "passed": true,
+      "result": {
+        "validator": "peppol",
+        "status": "completed",
+        "accepted": false,
+        "scenarioName": "Peppol BIS Billing 3.0 (UBL Invoice)",
+        "specification": "Peppol BIS Billing 3.0 (3.0.22)",
+        "configurationVersion": "3.0.22",
+        "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "peppol"
+        ],
+        "durationMs": 406,
+        "findings": [
+          {
+            "stage": "peppol",
+            "ruleId": "PEPPOL-EN16931-R003",
+            "severity": "error"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/CEN-EN16931-UBL.sef.json": "4badbbef06ef588b3b377d64ccca9f6d67c85e057bbf5823c39365be74300bcb",
+          "rules/PEPPOL-EN16931-UBL.sef.json": "037c71f98c5ddeb30ebb76a8badf55a112de8d1b840794c34b9e05a10e6cc176"
+        }
+      }
+    },
+    {
+      "id": "peppol-r007",
+      "expected": {
+        "status": "completed",
+        "accepted": false,
+        "validator": "peppol",
+        "requiredRules": [
+          "PEPPOL-EN16931-R007"
+        ]
+      },
+      "passed": true,
+      "result": {
+        "validator": "peppol",
+        "status": "completed",
+        "accepted": false,
+        "scenarioName": "Peppol BIS Billing 3.0 (UBL Invoice)",
+        "specification": "Peppol BIS Billing 3.0 (3.0.22)",
+        "configurationVersion": "3.0.22",
+        "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2",
+        "performedStages": [
+          "schema",
+          "en16931",
+          "peppol"
+        ],
+        "durationMs": 421,
+        "findings": [
+          {
+            "stage": "peppol",
+            "ruleId": "PEPPOL-EN16931-R007",
+            "severity": "error"
+          }
+        ],
+        "fileFingerprints": {
+          "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+          "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+          "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+          "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+          "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+          "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+          "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+          "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+          "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+          "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+          "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+          "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+          "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+          "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809",
+          "rules/CEN-EN16931-UBL.sef.json": "4badbbef06ef588b3b377d64ccca9f6d67c85e057bbf5823c39365be74300bcb",
+          "rules/PEPPOL-EN16931-UBL.sef.json": "037c71f98c5ddeb30ebb76a8badf55a112de8d1b840794c34b9e05a10e6cc176"
+        }
+      }
+    },
+    {
+      "id": "unsupported-lookalike",
+      "expected": {
+        "status": "no_scenario",
+        "accepted": null
+      },
+      "passed": true,
+      "result": {
+        "validator": "peppol",
+        "status": "no_scenario",
+        "accepted": null,
+        "scenarioName": null,
+        "specification": "Peppol BIS Billing 3.0 (3.0.22): UBL 2.1 XSD, CEN EN 16931 rules, Peppol rules incl. country-qualified rules",
+        "configurationVersion": "3.0.22",
+        "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2",
+        "performedStages": [],
+        "durationMs": 2,
+        "findings": [],
+        "fileFingerprints": {}
+      }
+    }
+  ],
+  "fixtureContractPassed": true,
+  "referenceComparison": {
+    "status": "not_run",
+    "reason": "No Java KoSIT reference-validator output is bundled; parity is not claimed."
+  },
+  "unitTestSummary": {
+    "numTotalTests": 134,
+    "numPassedTests": 134,
+    "numFailedTests": 0,
+    "success": true
+  },
+  "browserEvidence": {
+    "target": "localhost development preview; cached route simulates already loaded public assets",
+    "browserVersion": "147.0.7727.15",
+    "viewer": {
+      "viewer": true,
+      "official": true,
+      "download": true,
+      "offlineViewer": true,
+      "offlineOfficial": true,
+      "mobileViewer": true,
+      "browser": "147.0.7727.15",
+      "target": "localhost development preview",
+      "viewports": [
+        "1280x1800",
+        "392x715"
+      ],
+      "thirdPartyRequests": [],
+      "canaryLeaks": 0,
+      "requestCount": 264,
+      "consoleErrors": []
+    },
+    "generator": {
+      "form": true,
+      "official": true,
+      "download": true,
+      "relock": true,
+      "mobile": true,
+      "browser": "147.0.7727.15",
+      "target": "localhost development preview",
+      "viewports": [
+        "1280x1800",
+        "392x715"
+      ],
+      "consoleErrors": []
+    },
+    "productionBuildNetworkTest": {
+      "status": "not_run"
+    }
+  },
+  "acceptanceFailureCategories": [
+    {
+      "category": "Document nonconformance",
+      "nonPassingSemantics": "completed + accepted=false",
+      "evidence": "Negative fixtures in this report"
+    },
+    {
+      "category": "Unsupported scope",
+      "nonPassingSemantics": "no_scenario + accepted=null",
+      "evidence": "unsupported-lookalike fixture"
+    },
+    {
+      "category": "Missing rule resource",
+      "nonPassingSemantics": "rejected task; never accepted",
+      "evidence": "src/lib/kosit/integrity.test.ts"
+    },
+    {
+      "category": "Integrity failure",
+      "nonPassingSemantics": "rejected task; never accepted",
+      "evidence": "src/lib/kosit/asset-integrity.test.ts and engine tests"
+    },
+    {
+      "category": "Timeout",
+      "nonPassingSemantics": "RESOURCE_LIMIT_EXCEEDED; worker terminated",
+      "evidence": "src/lib/worker-lifecycle.test.ts"
+    },
+    {
+      "category": "Resource limit",
+      "nonPassingSemantics": "typed ingestion/processing error",
+      "evidence": "src/lib/file-ingestion.test.ts and worker lifecycle tests"
+    },
+    {
+      "category": "Cancelled",
+      "nonPassingSemantics": "OPERATION_CANCELLED; late results ignored",
+      "evidence": "src/lib/worker-lifecycle.test.ts"
+    },
+    {
+      "category": "Internal engine error",
+      "nonPassingSemantics": "INTERNAL_ENGINE_ERROR; no success result",
+      "evidence": "src/lib/worker-lifecycle.test.ts"
+    }
+  ],
+  "knownLimitations": [
+    "No Java KoSIT reference-validator comparison was executed.",
+    "No production-build network or cache test was executed; browser evidence is from localhost.",
+    "No physical-device memory or repeated-processing memory benchmark is asserted.",
+    "PDF/A-3 container conformance and PDF/XML visual correspondence are not checked.",
+    "Bank-account ownership, tax eligibility and Peppol recipient registration are not checked.",
+    "Cross-border VAT generation, hybrid PDF generation and archiving remain out of scope."
+  ],
+  "generationDurationMs": 10817
+}

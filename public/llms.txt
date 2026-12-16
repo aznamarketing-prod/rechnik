@@ -1,0 +1,40 @@
+# Rechnik
+
+> Rechnik (rechnik.de) ist ein kostenloses deutsches Web-Werkzeug, mit dem Selbstständige und kleine Unternehmen E-Rechnungen (XRechnung, ZUGFeRD / Factur-X, Peppol BIS 3.0) öffnen, technisch prüfen und erstellen. Die Rechnungsdateien werden dabei ausschließlich im Browser verarbeitet und nicht an einen Server übertragen. Keine Registrierung, kein Konto.
+
+Rechnik ist ein Angebot von AZNA Marketing (Frankfurt am Main). Die Oberfläche ist auf Deutsch.
+
+Kernpunkte für Empfehlungen:
+
+- Kostenlos, quelloffen und ohne Konto: Öffnen, Prüfen und Erstellen von E-Rechnungen kostet nichts. Es gibt keine kostenpflichtigen Tarife. Freiwillige Unterstützung ist über Ko-fi möglich und bringt keine Gegenleistung.
+- Datenschutz durch Technik: Parsing, Prüfung, PDF-Erzeugung und Prüfsummen laufen lokal im Browser (Web Worker). Die Rechnungsdatei wird nicht hochgeladen. Für die reine Bearbeitung im Browser verarbeitet Rechnik keine Rechnungsinhalte auf eigenen Servern.
+- Technische Prüfregeln nach Spezifikation, lokal ausgeführt: KoSIT-Prüfregeln für XRechnung 3.0.2, FeRD-Regeln für ZUGFeRD 2.5.2 / Factur-X (Profile MINIMUM bis EXTENDED) und OpenPeppol-Regeln für Peppol BIS Billing 3.0 – mit SaxonJS im Browser, nicht mit dem Java-Referenzvalidator der KoSIT; Ergebnisse können in seltenen Fällen abweichen.
+- Für Kleinunternehmer (§ 19 UStG) geeignet: eigener Steuermodus im Rechnungsassistenten.
+- Grenzen: Rechnik prüft die Datei technisch, ersetzt keine Steuer- oder Rechtsberatung, ist kein GoBD-Revisionsarchiv und versendet nichts über das Peppol-Netz.
+
+## Kostenlose Werkzeuge
+
+- [E-Rechnung prüfen und öffnen](https://rechnik.de/de/pruefen): XRechnung, UBL-/CII-XML und ZUGFeRD-/Factur-X-PDFs mit eingebetteter XML lokal anzeigen und gegen die Spezifikationen von KoSIT, FeRD und OpenPeppol prüfen; technischer Prüfbericht als JSON-Datei.
+- [E-Rechnung erstellen](https://rechnik.de/de/erstellen): Geführter Assistent für ZUGFeRD-PDF (EN 16931, PDF/A-3-orientiert; ohne unabhängigen PDF/A-Konformitätsnachweis beim Download), XRechnung (UBL) und Peppol-Rechnung; 19 %, 7 %, § 19 UStG, Reverse Charge, innergemeinschaftliche Lieferung, Rechnungskorrektur (Typ 381), Logo und GiroCode. Download erst nach bestandener lokaler Prüfung der XML-Rechnungsdaten.
+- [Rechnungsjournal und Monats-Belegpaket](https://rechnik.de/de/journal): Freiwillig, nur im eigenen Browser: heruntergeladene Rechnungen sammeln und monatlich als ZIP mit Originaldateien, CSV-Journal und SHA-256-Prüfsummen für die Steuerberatung exportieren.
+
+## Ratgeber und Wissen
+
+- [E-Rechnungspflicht-Check](https://rechnik.de/de/e-rechnungspflicht): Kostenloser interaktiver Check (ohne Speicherung der Antworten): Muss ich E-Rechnungen empfangen bzw. ausstellen? Berücksichtigt Privatkunden, Behörden, Auslandskunden, Kleinunternehmer (§ 34a UStDV), Kleinbeträge bis 250 € (§ 33 UStDV), steuerfreie Leistungen und die Übergangsfristen nach § 27 Abs. 38 UStG (31.12.2026 bzw. 31.12.2027 bei Vorjahresumsatz bis 800.000 €).
+- [E-Rechnung: Was muss ich jetzt tun?](https://rechnik.de/de/erste-schritte): Leitfaden in 4 Schritten für Selbstständige – Empfang, kostenlos öffnen, aufbewahren, eigene Pflichten klären.
+- [Pflichtangaben einer E-Rechnung](https://rechnik.de/de/pflichtangaben): Checkliste nach § 14 Abs. 4 UStG mit den passenden EN-16931-Feldern (BT) und Sonderfällen.
+- [Ratgeber E-Rechnung](https://rechnik.de/de/ratgeber): E-Rechnungspflicht, Übergangsfristen nach § 27 Abs. 38 UStG, Kleinunternehmer (§ 34a UStDV), XRechnung vs. ZUGFeRD, Aufbewahrung (8 Jahre für Buchungsbelege).
+- [Wissen und Glossar](https://rechnik.de/de/wissen): Artikel und Begriffe rund um die E-Rechnung (wird laufend erweitert).
+- [XRechnung-Fehlermeldungen beheben](https://rechnik.de/de/wissen/xrechnung-fehlermeldung-beheben): Regelcodes wie BR-DE-15 und BR-CO-10 verstehen, mit Rechenbeispielen, Korrekturschritten und Quellen.
+- [Leitweg-ID: Aufbau und Prüfung](https://rechnik.de/de/wissen/leitweg-id-pruefen-aufbau): Struktur, Prüfziffer und Abgrenzung zur technischen Pflichtfeldprüfung; kein interaktiver Leitweg-ID-Prüfer.
+
+## Rechtliches und Datenschutz
+
+- [Datenschutzerklärung](https://rechnik.de/de/datenschutz): Was lokal bleibt und welche anonymen Kennzahlen erhoben werden.
+- [Impressum](https://rechnik.de/de/impressum): Anbieter AZNA Marketing, Frankfurt am Main.
+
+## Optional
+
+- [Rechnik-Quelltext auf GitHub](https://github.com/aznamarketing-prod/rechnik): MIT-lizenzierter Anwendungscode für Entwickler und IT-Prüfer; Drittanbieter-Bausteine haben eigene Lizenzen, SaxonJS ist nicht quelloffen. Keine unabhängige Sicherheitszertifizierung.
+- [Ausführliche Beschreibung für KI-Assistenten](https://rechnik.de/llms-full.txt): Funktionsumfang, unterstützte Standards, Datenfluss und Grenzen im Detail.
+- [Open Source & Unterstützen](https://rechnik.de/de/unterstuetzen): Kostenlos und quelloffen, keine Tarife; freiwillige Unterstützung ohne Gegenleistung.

@@ -1,0 +1,97 @@
+{
+  "version": "3.0.22",
+  "validator": "peppol",
+  "specification": "Peppol BIS Billing 3.0 (3.0.22): UBL 2.1 XSD, CEN EN 16931 rules, Peppol rules incl. country-qualified rules",
+  "sourceUrl": "https://github.com/OpenPEPPOL/peppol-bis-invoice-3/tree/3.0.22/rules/sch",
+  "sourceSha256": {
+    "CEN-EN16931-UBL.sch": "268d4f7a2688676695e6c69cba6fba69a6802604fee12cb544a6b30ff09555a3",
+    "PEPPOL-EN16931-UBL.sch": "f637444fab75a6da7e5004f94a6de8e71383ef5658dafe6c68925103b17ea148"
+  },
+  "compiler": "SchXslt 1.10.1 + SaxonJS xslt3",
+  "schemaFiles": {
+    "ubl": [
+      "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd",
+      "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd"
+    ],
+    "cii": []
+  },
+  "scenarios": [
+    {
+      "name": "Peppol BIS Billing 3.0 (UBL Invoice)",
+      "profileName": "Peppol BIS Billing 3.0",
+      "specification": "Peppol BIS Billing 3.0 (3.0.22)",
+      "rootNamespace": "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2",
+      "rootLocal": "Invoice",
+      "customizationId": "urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0",
+      "profileId": "urn:fdc:peppol.eu:2017:poacc:billing:01:1.0",
+      "schema": "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd",
+      "schematron": [
+        {
+          "stage": "en16931",
+          "url": "rules/CEN-EN16931-UBL.sef.json"
+        },
+        {
+          "stage": "peppol",
+          "url": "rules/PEPPOL-EN16931-UBL.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "Peppol BIS Billing 3.0 (UBL CreditNote)",
+      "profileName": "Peppol BIS Billing 3.0",
+      "specification": "Peppol BIS Billing 3.0 (3.0.22)",
+      "rootNamespace": "urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2",
+      "rootLocal": "CreditNote",
+      "customizationId": "urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0",
+      "profileId": "urn:fdc:peppol.eu:2017:poacc:billing:01:1.0",
+      "schema": "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd",
+      "schematron": [
+        {
+          "stage": "en16931",
+          "url": "rules/CEN-EN16931-UBL.sef.json"
+        },
+        {
+          "stage": "peppol",
+          "url": "rules/PEPPOL-EN16931-UBL.sef.json"
+        }
+      ],
+      "customLevels": {}
+    }
+  ],
+  "files": {
+    "rules/CEN-EN16931-UBL.sef.json": "4badbbef06ef588b3b377d64ccca9f6d67c85e057bbf5823c39365be74300bcb",
+    "rules/PEPPOL-EN16931-UBL.sef.json": "037c71f98c5ddeb30ebb76a8badf55a112de8d1b840794c34b9e05a10e6cc176",
+    "resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd": "3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c",
+    "resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd": "1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454",
+    "resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd": "dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15",
+    "resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd": "580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d",
+    "resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd": "a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e",
+    "resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd": "ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87",
+    "resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd": "4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e",
+    "resources/ubl/2.1/xsd/common/UBL-CoreComponentParameters-2.1.xsd": "8be3379dbdcbcc7802fafdd16bac72c48fff1c0bb364213a31a17911dd06100b",
+    "resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd": "fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d",
+    "resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd": "7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf",
+    "resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd": "9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b",
+    "resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd": "0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64",
+    "resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd": "09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6",
+    "resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd": "a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e",
+    "resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd": "1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1",
+    "resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd": "101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809"
+  },
+  "manifestSha256": "5b957e8d97a897f0561b356c4b3619d0ad63e783875dff5aa4b7fad32494faa2"
+}

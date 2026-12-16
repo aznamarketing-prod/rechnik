@@ -1,0 +1,239 @@
+{
+  "version": "2026-11-pinned",
+  "validator": "zugferd",
+  "specification": "ZUGFeRD 2.5.x / Factur-X 1.09.x (FeRD / FNFE-MPE profile rules)",
+  "publisherCommit": "97ba0f3d4ef2abed5780e9490d5c3a2be832ab1d",
+  "mirrorCommit": "d0c39409ec2d058ef461d1107791c5dce0f2e513",
+  "schemaFiles": {
+    "ubl": [],
+    "cii": []
+  },
+  "scenarios": [
+    {
+      "name": "ZUGFeRD / Factur-X MINIMUM",
+      "profileName": "MINIMUM",
+      "specification": "ZUGFeRD 2.5 / Factur-X 1.09 / MINIMUM",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:factur-x.eu:1p0:minimum",
+      "schema": "minimum/Factur-X_MINIMUM.xsd",
+      "schemaFiles": [
+        "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "minimum/Factur-X_MINIMUM.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "minimum/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X MINIMUM",
+      "profileName": "MINIMUM",
+      "specification": "ZUGFeRD 2.5 / Factur-X 1.09 / MINIMUM",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:zugferd.de:2p0:minimum",
+      "schema": "minimum/Factur-X_MINIMUM.xsd",
+      "schemaFiles": [
+        "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "minimum/Factur-X_MINIMUM.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "minimum/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X BASIC WL",
+      "profileName": "BASIC WL",
+      "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / BASIC WL",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:factur-x.eu:1p0:basicwl",
+      "schema": "basicwl/Factur-X_BASICWL.xsd",
+      "schemaFiles": [
+        "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "basicwl/Factur-X_BASICWL.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "basicwl/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X BASIC WL",
+      "profileName": "BASIC WL",
+      "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / BASIC WL",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:zugferd.de:2p0:basicwl",
+      "schema": "basicwl/Factur-X_BASICWL.xsd",
+      "schemaFiles": [
+        "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "basicwl/Factur-X_BASICWL.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "basicwl/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X BASIC",
+      "profileName": "BASIC",
+      "specification": "ZUGFeRD 2.5 / Factur-X 1.09 / BASIC",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:cen.eu:en16931:2017#compliant#urn:factur-x.eu:1p0:basic",
+      "schema": "basic/Factur-X_BASIC.xsd",
+      "schemaFiles": [
+        "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "basic/Factur-X_BASIC.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "basic/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X BASIC",
+      "profileName": "BASIC",
+      "specification": "ZUGFeRD 2.5 / Factur-X 1.09 / BASIC",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:cen.eu:en16931:2017#compliant#urn:zugferd.de:2p0:basic",
+      "schema": "basic/Factur-X_BASIC.xsd",
+      "schemaFiles": [
+        "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "basic/Factur-X_BASIC.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "basic/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X EN 16931",
+      "profileName": "EN 16931",
+      "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EN 16931",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:cen.eu:en16931:2017",
+      "schema": "en16931/Factur-X_EN16931.xsd",
+      "schemaFiles": [
+        "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "en16931/Factur-X_EN16931.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "en16931/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X EXTENDED",
+      "profileName": "EXTENDED",
+      "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EXTENDED",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:cen.eu:en16931:2017#conformant#urn:factur-x.eu:1p0:extended",
+      "schema": "extended/Factur-X_EXTENDED.xsd",
+      "schemaFiles": [
+        "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "extended/Factur-X_EXTENDED.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "extended/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    },
+    {
+      "name": "ZUGFeRD / Factur-X EXTENDED",
+      "profileName": "EXTENDED",
+      "specification": "ZUGFeRD 2.5.2 / Factur-X 1.09.2 / EXTENDED",
+      "rootNamespace": "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100",
+      "rootLocal": "CrossIndustryInvoice",
+      "customizationId": "urn:cen.eu:en16931:2017#conformant#urn:zugferd.de:2p0:extended",
+      "schema": "extended/Factur-X_EXTENDED.xsd",
+      "schemaFiles": [
+        "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+        "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+        "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+        "extended/Factur-X_EXTENDED.xsd"
+      ],
+      "schematron": [
+        {
+          "stage": "zugferd",
+          "url": "extended/rules.sef.json"
+        }
+      ],
+      "customLevels": {}
+    }
+  ],
+  "files": {
+    "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "7830de0041e47dd035fb482d369414422768ff215a3cf668f9fa83f720cec2cc",
+    "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "f669cd8fc2adb1ebbc983bbfe0beed56d0bdf40e5792eb2d79f7256bcc65ab3a",
+    "minimum/Factur-X_1.09_MINIMUM_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "06d4245cc75927b3cf016fae8162249c95167158ed2e512dc63d6e7e5c89fed3",
+    "minimum/Factur-X_MINIMUM.xsd": "dbd1e4cafb4e8c5a3e58c05649ab7009b0c8fcbc5c41b652f3b3fc96207e87f3",
+    "minimum/rules.sef.json": "5b6683d7532d44bae9e9b6074cd13878363aab99a2f525dec1cb39392667bfc9",
+    "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "5d72dd3f0df511b2994ea41b199685f9cc538e9ce57d50c84d21988fe1455c6e",
+    "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "17d5300dcb6d7c1d7ac70c4d28c89fd3b778abb820129ac320b9010d4dc6bed3",
+    "basicwl/Factur-X_1.09.2_BASICWL_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "2f4686c41172611f7fc2347a7103a12c01746da17a5f7eded53254ceeff2469f",
+    "basicwl/Factur-X_BASICWL.xsd": "6cd8f22081b659ebeb0a86a741ed454d1771460b822579a55b43f5f0cdd81356",
+    "basicwl/rules.sef.json": "5f48b2b98f1f5dfd449e4008c20659b37963f472a48f6664f88f613d75a54e04",
+    "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "fd6958ad55567fbffb127b62b80d9cc76039a6f90315b81cba890646b824743f",
+    "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "69304e326166e4daf02b0f3822d302327dfeff07f0ef16df5b100aa4bdfc5da7",
+    "basic/Factur-X_1.09_BASIC_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "0386218417686704266ee06991ab0312d46317757a87378246593c328bc64fd6",
+    "basic/Factur-X_BASIC.xsd": "5323ab1d1bb8f42ee8180cc153b29246b6fe1cec6446d048fd34d6f33a8f7512",
+    "basic/rules.sef.json": "1e4b432e344808ea64aa485d8d8867d372cb426e4de179e3b136104fa18c069d",
+    "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "4bd1753b1f078ecc50468ec90e505a63a72c6c1f2449a893f37c72a2e933fe04",
+    "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "d6bf8e38c3d5595c670655ccb7ee89655ae244943aaf09a31758160caabc7894",
+    "en16931/Factur-X_1.09.2_EN16931_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "60ee4d11da40c7ec42a4da1fb77b5d7bbffcdce42afd863fcd9da9334765315c",
+    "en16931/Factur-X_EN16931.xsd": "cb98b34e59398fcd8d48f29963a3fd6f4c49af9a8307569f4a1ced634f1aa885",
+    "en16931/rules.sef.json": "bf583b7bb315c3ec7c590e8c6a346cfff1b44923f6c4bc1e87979727d5e243da",
+    "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd": "ece13000d4f99c97ef09b909e9f8646d45415c46fd24d19d3c9b771c72ae2b34",
+    "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd": "83cef3c48a6c83149733ffdced362e230e9ae482f62acdfb8c0fb3a919452fdb",
+    "extended/Factur-X_1.09.2_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd": "c6c9f7b3f36c821999f20d7b7fff30db64112bc7b2a8f132e3d048d859855d00",
+    "extended/Factur-X_EXTENDED.xsd": "2accff44dbdc405f38fd35d789ff5e6262396940356ed362009509cd024556c6",
+    "extended/rules.sef.json": "a5bd8b09035bfbf2683451b8b3b9469b3b6b439679ea85679670a802ba19e98f"
+  },
+  "manifestSha256": "0afb8faf8cc6c001a485240317a2a5fe552caae144e4f255236486ee928c25aa"
+}

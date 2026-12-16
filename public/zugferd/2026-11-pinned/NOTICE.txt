@@ -1,0 +1,7 @@
+Technical artifacts: FeRD / FNFE-MPE, Apache-2.0.
+BASIC WL, EN16931 and EXTENDED: publisher France_RFE commit 97ba0f3d4ef2abed5780e9490d5c3a2be832ab1d (Factur-X 1.09.2).
+MINIMUM and BASIC: official Factur-X 1.09 artifacts mirrored by Akretion, commit d0c39409ec2d058ef461d1107791c5dce0f2e513.
+Source URLs and SHA-256 hashes: scripts/zugferd-sources.json.
+Modification: code database bound as an inline XSLT document node, then compiled with SaxonJS xslt3 2.7. Rule expressions otherwise unchanged.
+No French CTC extensions are run. No PDF/A or tax certification is provided.
+Rights: https://www.ferd-net.de/en/ueber-uns/ressourcen-1/veroeffentlichungen/disclaimer-and-rights-of-use-zugferd

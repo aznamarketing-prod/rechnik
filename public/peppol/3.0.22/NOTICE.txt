@@ -1,0 +1,4 @@
+Peppol BIS Billing 3.0 validation artefacts, release 3.0.22, OpenPeppol AISBL (CEN EN 16931 rules: CEN/TC 434).
+Source: https://github.com/OpenPEPPOL/peppol-bis-invoice-3/tree/3.0.22/rules/sch
+Modification: compiled unchanged with SchXslt 1.10.1 and SaxonJS xslt3. UBL 2.1 schemas: OASIS.
+This checks documents only. Nothing is sent over the Peppol network and recipient registration is not checked.
