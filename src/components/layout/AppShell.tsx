@@ -71,10 +71,10 @@ export function AppShell({ children }: { children: ReactNode }) {
             <RechnikLogo size="sm" />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">E-Rechnungen prüfen und erstellen – direkt im Browser, für Selbstständige und kleine Unternehmen.</p>
             <p className="mt-3 inline-flex items-center gap-1.5 text-xs text-muted-foreground"><Lock className="h-3.5 w-3.5 text-success" aria-hidden />Rechnungsdateien bleiben auf Ihrem Gerät</p>
-            <a href="https://azna-marketing.com" target="_blank" rel="noopener noreferrer" className="mt-5 block max-w-xs rounded-lg border border-border bg-background/60 p-3 transition-colors hover:border-primary/40">
+            <a href="https://azna-marketing.com/individuelle-web-apps?ref=rechnik&track=B&source=rechnik-footer" target="_blank" rel="noopener" className="mt-5 block max-w-xs rounded-lg border border-border bg-background/60 p-3 transition-colors hover:border-primary/40">
               <span className="block text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Entwicklung &amp; Betrieb</span>
               <img src={aznaLogo.url} alt="AZNA Marketing" width={120} height={30} loading="lazy" className="mt-2 h-6 w-auto object-contain" />
-              <span className="mt-1.5 block text-xs text-muted-foreground">Webentwicklung &amp; Digitalagentur ↗</span>
+              <span className="mt-1.5 block text-xs text-muted-foreground">Individuelle Web-Apps &amp; Unternehmenswebsites (Frankfurt) ↗</span>
             </a>
           </div>
           {FOOTER_COLUMNS.map((column) => (
