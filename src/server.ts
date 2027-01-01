@@ -4,6 +4,7 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 import { getEdgeRedirect } from "./lib/edge-redirects";
 import { withSecurityHeaders } from "./lib/security-headers";
+import { checkBotGuard } from "./lib/bot-guard";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -50,6 +51,8 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // CompressionStream) or set content-encoding here or in a server route: the body gets encoded
 // twice and renders garbled.
 async function respond(request: Request, env: unknown, ctx: unknown): Promise<Response> {
+  const blocked = checkBotGuard(request);
+  if (blocked) return blocked;
   const redirect = getEdgeRedirect(request);
   if (redirect) return redirect;
   try {
